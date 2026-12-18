@@ -1,33 +1,46 @@
-### Adiba Tirandaz — Full Stack Developer
+# Hi, I'm Adiba Tirandaz
 
-Full-Stack Web Engineering & Frontend Architecture (`6+ Years`, Feb 2019 – Present) · M.Sc. Computer Science · Pune, India
+**Software Engineer | 5+ Years of Experience | Angular, React & TypeScript | Transitioning to Java Full-Stack Development**
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+Pune, India · [Portfolio](https://tirandazadiba1-blip.github.io/adiba-portfolio/) · [LinkedIn](https://www.linkedin.com/in/adiba-tirandaz-09a94236b/) · `tirandazadiba1@gmail.com`
 
-- **Portfolio:** [tirandazadiba1-blip.github.io/adiba-portfolio](https://tirandazadiba1-blip.github.io/adiba-portfolio/)
-- **LinkedIn:** [linkedin.com/in/adiba-tirandaz-09a94236b](https://www.linkedin.com/in/adiba-tirandaz-09a94236b/)
-- **Email:** tirandazadiba1@gmail.com
+---
 
-#### Technical Stack
-- **Languages:** TypeScript, JavaScript (ES6+), Python, Java, PHP, SQL
-- **Frontend:** Angular, React, RxJS, NgRx, HTML5, CSS3, SCSS
-- **Backend & Databases:** Node.js, Express.js, Python, Flask, Java, REST APIs, PostgreSQL, MySQL, Redis *(secondary: PHP, CodeIgniter)*
-- **Architecture & Performance:** SOLID principles, OOP, design patterns, modular architecture, reusable components, lazy loading, OnPush change detection, code splitting, caching, API pagination, debouncing/throttling, SQL & bundle optimization, React rendering optimization
-- **Security & Testing:** JWT, OAuth, RBAC, bcrypt, Jasmine, Karma, Postman, unit/integration/functional/E2E testing
-- **Cloud, DevOps & Leadership:** AWS (EC2, S3), Docker, GitHub Actions, CI/CD, Git, GitHub, Bitbucket, Agile/Scrum, technical leadership, mentoring, code reviews
-- **AI-Assisted Engineering:** GitHub Copilot, ChatGPT, Google Antigravity (debugging, code reviews, test generation, agentic workflows)
+## About Me
+- Software Engineer with **5+ years of professional software development experience**, primarily building production web applications in **Angular, React, TypeScript, JavaScript, HTML5, and CSS3**, alongside earlier **PHP, CodeIgniter, and MySQL** web development experience.
+- Experienced in **REST API integration, JWT authentication integration, RBAC (frontend), WebSockets, Git & CI/CD workflows, Agile/Scrum coordination, client communication (POC), code reviews, and training freshers** in programming fundamentals, frontend development, and Git.
+- Currently transitioning toward **Java Full-Stack Development** with an initial learning focus on **Core Java, Object-Oriented Programming (OOP), Data Structures and Algorithms (DSA), and SQL**.
+- Open to **permanent, full-time** opportunities in **Pune (On-site / Hybrid)**, **Remote India**, and **international opportunities**—across **Frontend (Angular & React)** as well as **Junior / Associate Java Full-Stack and Java Backend** roles.
 
-#### Recent Experience & Highlights
-- **Zipflex Technologies LLP (`Aug 2026 – Dec 2026`):** Led React/TypeScript frontend architecture and full-stack delivery (Node.js, Express.js, PostgreSQL, JWT/OAuth/RBAC, Docker) while coordinating a four-developer team on the Centralized Drone Monitoring Platform (CDMP).
-- **Ironalytics Private Limited (`Apr 2023 – Apr 2025`):** Delivered full-stack Angular, TypeScript, Node.js, and MySQL features for the Pipeline Management System (PIL); served as Scrum Master, primary client POC, and mentored three interns.
-- **Bridge Monitoring & Maintenance System (`Jul 2022 – Mar 2023`):** Led a three-person cross-functional team building an Angular web frontend integrated via REST APIs with a Java-based backend and iOS mobile app.
-- **Broadstairs IT Solutions (`Feb 2019 – Jun 2022`):** Progressed from Intern to Software Engineer building Angular, TypeScript, Python/Flask, and PHP/CodeIgniter web applications (*Sortted*, *Pantomah*, *Ryzali*).
+---
+
+## Verified Technical & Professional Skills
+
+| Category | Skills |
+| :--- | :--- |
+| **Frontend & UI (Professional)** | Angular, React, TypeScript, JavaScript, HTML5, CSS3, RxJS, NgRx, REST API Integration, JWT Authentication Integration, RBAC (Frontend), WebSockets, Figma |
+| **Version Control & Workflows** | Git, GitHub, Bitbucket, GitHub Actions, CI/CD Workflows, Postman, Code Reviews |
+| **Previous Backend Exposure** | PHP, CodeIgniter, MySQL *(early-career project experience — Ryzali)* |
+| **Testing (Basic Familiarity)** | Jasmine *(Basic)*, Karma *(Basic)* |
+| **Management, Agile & Mentoring** | Jira Management, Agile / Scrum Coordination, Client Communication (POC), Team Coordination, Fresher Training & Mentoring, Git & Version Control Training |
+| **Currently Learning (Initial Focus)** | Core Java, Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), SQL *(actively learning; not claimed as professional experience)* |
+
+---
+
+## Highlighted Projects
+
+- **[CtrlAltHired](https://tirandazadiba1-blip.github.io/adiba-portfolio/#projects)** *(Ongoing Independent Project — Private Repo)*  
+  Local-first career automation platform with an implemented **React 18, TypeScript, and Vite** frontend (onboarding UI, Google OAuth 2.0 PKCE & incremental Gmail read-only OAuth flows, dynamic profile questionnaire). Intentionally planning to migrate the backend to **Java / Spring Boot and SQL** *(planned; Java implementation not yet completed)*.
+- **[Angular Auth Starter Kit](https://github.com/tirandazadiba1-blip/angular-auth-starter-kit)**  
+  Modular Angular & TypeScript authentication reference using Signals, Standalone Components, Route Guards, and HTTP Interceptors.
+- **[E-Learning Platform (Angular 19)](https://github.com/tirandazadiba1-blip/e-learning-platform-angular19)**  
+  Angular 19 and TypeScript LMS showcasing standalone components and clean modular structure.
+- **[Digital Banking Platform (Angular)](https://github.com/tirandazadiba1-blip/digital-banking-platform-angular)**  
+  Modular Angular & TypeScript frontend architecture prototype.
+
+---
+
+## Education & Certification
+- **M.Sc. Computer Science** — Savitribai Phule Pune University (2020)
+- **B.Sc. Computer Science** — Savitribai Phule Pune University (2018)
+- **Introduction to Front End Development** — Simplilearn SkillUp (June 2026 | Credential ID: `10312784`)
